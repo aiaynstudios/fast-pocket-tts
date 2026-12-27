@@ -1,0 +1,13 @@
+# User service. Edit the path, then:
+#   cp contrib/fast-pocket-tts.service ~/.config/systemd/user/
+#   systemctl --user enable --now fast-pocket-tts
+[Unit]
+Description=Pocket TTS server (Rust)
+
+[Service]
+WorkingDirectory=%h/fast-pocket-tts
+ExecStart=%h/fast-pocket-tts/target/release/fast-pocket-tts
+Restart=on-failure
+
+[Install]
+WantedBy=default.target

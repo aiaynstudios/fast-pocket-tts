@@ -1,0 +1,5 @@
+name: fast-pocket
+version: 0.1.0
+description: "Pocket TTS on a local Rust server, as TTS provider 'fast-pocket' with real PCM streaming for live voice. Needs the fast-pocket-tts server running."
+author: aiaynstudios
+kind: standalone

@@ -1,0 +1,8 @@
+/target/
+/models/
+/voices/
+*.safetensors
+*.onnx
+*.wav
+__pycache__/
+.venv/
